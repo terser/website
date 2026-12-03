@@ -1,27 +1,27 @@
 [
   {
-    "caption": "INSTABOOST",
-    "image": "https://opencollective-production.s3.us-west-1.amazonaws.com/account-avatar/788d1f9c-8328-4470-a2c3-e8967f5cba95/CIRCLE_gray.png",
-    "infoLink": "https://instaboost.com/tiktok"
-  },
-  {
     "caption": "Fun88",
-    "image": "https://opencollective-production.s3.us-west-1.amazonaws.com/account-avatar/1688ebca-4984-4b9b-a24d-8fdd1233892f/fun88-logo.png",
+    "image": "https://images.opencollective.com/fun88-official/bf2843c/logo.png",
     "infoLink": "https://global.fun88.com/"
   },
   {
     "caption": "Airbnb",
-    "image": "https://opencollective-production.s3.us-west-1.amazonaws.com/0b26a840-d57a-11e9-a92b-dfce8d6cf8c1.png",
+    "image": "https://images.opencollective.com/airbnb/d327d66/logo.png",
     "infoLink": "https://www.airbnb.com/"
   },
   {
     "caption": "BestKru",
-    "image": "https://opencollective-production.s3.us-west-1.amazonaws.com/account-avatar/d014fe9a-f647-41ab-a6bb-e42985761a66/e26d6596-8351-4094-9e4e-f8eb6229613b.png",
+    "image": "https://images.opencollective.com/bestkru/15279cf/logo.png",
+    "infoLink": "https://bestkru.com/"
+  },
+  {
+    "caption": "BestKru",
+    "image": "https://images.opencollective.com/bestkru/15279cf/logo.png",
     "infoLink": "https://bestkru.com/"
   },
   {
     "caption": "Buy Youtube Subscribers",
-    "image": "https://opencollective-production.s3.us-west-1.amazonaws.com/account-avatar/eb5da272-eba5-49b7-b26e-d0271809edac/logo.png",
+    "image": "https://images.opencollective.com/buy-youtube-subscribers/e553205/logo.png",
     "infoLink": "https://mysocialfollowing.com/youtube/subscribers"
   }
 ]
